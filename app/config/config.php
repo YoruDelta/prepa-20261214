@@ -1,8 +1,6 @@
 <?php
 return [
-    'db_dsn'     => 'mysql:host=localhost;port=3306;dbname=market_flow;charset=utf8mb4',
-    'usr' => 'root',
-    'pwd' => '',
+    'db_dsn'     => 'sqlite:' . __DIR__ . '/../../database/app.sqlite',
     'views_path' => __DIR__ . '/../views',
     'base_url' => '/'
 ];

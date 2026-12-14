@@ -32,7 +32,7 @@
             <?php endforeach; ?>
         </select><br>
         <label for="dateDebut">Date de debut :</label>
-        <input type="dateDebut" name="dateDebut" id="dateDebut" placeholder="date de debut de tournee"><br>
+        <input type="date" name="dateDebut" id="dateDebut" placeholder="date de debut de tournee"><br>
         <label for="heureDebut">Heure :</label>
         <select name="heureDebut" id="heureDebut" required><br>
             <option value="">-- choisir --</option>
@@ -41,7 +41,7 @@
             <?php endfor; ?>
         </select><br>
         <label for="dateFin">Date de fin :</label>
-        <input type="dateFin" name="dateFin" id="dateFin" placeholder="date de fin de tournee"><br>
+        <input type="date" name="dateFin" id="dateFin" placeholder="date de fin de tournee"><br>
         <select name="heureFin" id="heureFin" required>
             <option value="">-- choisir --</option>
             <?php for ($h = 0; $h < 24; $h++): ?>

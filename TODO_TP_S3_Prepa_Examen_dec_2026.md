@@ -27,17 +27,17 @@
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | 6/ 6                                |
+| 1. Conception de la base               | 8/ 8                                |
+| 2. Jeu de données de test              | 6/ 6                               |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
@@ -69,24 +69,24 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 2. Jeu de données de test
 
-| ✔   | Tâche                                                                         | Qui       | Statut  | Remarque |
-| --- | ----------------------------------------------------------------------------- | --------- | ------- | -------- |
-| [ ] | Script `insert_data.sql` créé                                                 | ETU005011 | À faire |          |
-| [ ] | Au moins 4 motos et 4 livreurs                                                | ETU005011 | À faire |          |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | ETU005011 | À faire |          |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | ETU005011 | À faire |          |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU005011 | À faire |          |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois                             | ETU005011 | À faire |          |
+| ✔    | Tâche                                                                         | Qui       | Statut  | Remarque |
+| ---- | ----------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [ x] | Script `insert_data.sql` créé                                                 | ETU005011 | À faire |          |
+| [ x] | Au moins 4 motos et 4 livreurs                                                | ETU005011 | À faire |          |
+| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | ETU005011 | À faire |          |
+| [ x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | ETU005011 | À faire |          |
+| [ x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU005011 | À faire |          |
+| [ x] | Pannes insérées, dont une qui chevauche deux mois                             | ETU005011 | À faire |          |
 
 ## 3. Saisie des tournées
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| ✔   | Tâche                                                                                               | Qui | Statut  | Remarque |
+| --- | --------------------------------------------------------------------------------------------------- | --- | ------- | -------- |
+| [ ] | Formulaire de saisie : date et heure de début                                                       |     | À faire |          |
+| [ ] | Formulaire de saisie : date et heure de fin                                                         |     | À faire |          |
+| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         |     | À faire |          |
+| [ ] | Formulaire de saisie : montant du carburant                                                         |     | À faire |          |
+| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début |     | À faire |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 

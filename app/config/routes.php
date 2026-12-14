@@ -2,7 +2,7 @@
 
 
 Flight::group('', function() {
-    Flight::get('GET /', function() {
+    Flight::route('GET /', function() {
         Flight::render('home');
     });
 });

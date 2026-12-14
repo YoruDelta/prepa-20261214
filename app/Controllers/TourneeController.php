@@ -18,6 +18,7 @@ class TourneeController{
         $liv = new LivreurModel(Flight::db());
         $mot = new MotoModel(Flight::db());
 
+
         Flight::render('home', ['livreurs' => $liv->findAll(), 'motos' => $mot->findAll()]);
     }
 

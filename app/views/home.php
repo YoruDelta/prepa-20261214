@@ -17,6 +17,7 @@
 </head>
 
 <body>
+    <h2>Formulaire de tournee</h2>
     <form action="/save-tournee" method="post">
         <label for="livreurs">Livreurs :</label>
         <select name="livreurs" id="livreurs">
@@ -39,6 +40,7 @@
                 <option value="<?= $h ?>"><?= sprintf('%02d h', $h) ?></option>
             <?php endfor; ?>
         </select><br>
+        <label for="dateFin">Date de fin :</label>
         <input type="dateFin" name="dateFin" id="dateFin" placeholder="date de fin de tournee"><br>
         <select name="heureFin" id="heureFin" required>
             <option value="">-- choisir --</option>
